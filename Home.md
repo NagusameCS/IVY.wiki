@@ -14,3 +14,17 @@ Welcome to **IVYSTUDY**, a dynamic and interactive study platform designed to pr
 | 2  | [Statistics](www.ivystudy.org/info)       | The statistics page         |
 | 3  | [Page Backups and HTML](https://github.com/NagusameCS/Backups/tree/main)       | The Repo were the HTML for the page will be stored and backed up         |
 
+## Basic Explination
+
+```mermaid
+flowchart TD
+    A[IVYStudy.org Frontend] -->|Fetches via raw.githubusercontent.com| B[Main JSON Index File]
+    B --> C[Parse JSON with lesson tags and structure]
+    C --> D[Determine required lesson paths]
+    D -->|Fetch specific files| E[Access Raw Lesson Files from GitHub]
+    E --> F[Dynamically Render Content on Site]
+    A -.-> G[Note: Raw protocol used instead of GitHub API]
+```
+
+
+
