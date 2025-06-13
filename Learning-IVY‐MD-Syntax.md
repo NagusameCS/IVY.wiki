@@ -41,15 +41,44 @@ _Italic_
 ```
 
 To use ***BOTH Bold & Italics Simultaneously***: Use *** around text
-
-
-
+```
+***BOTH Bold & Italics***
+```
 
 --- 
-##  Dividers  
+## ━━━ Dividers ━━━ 
 --- 
 
-##  Bullet Points  
+Those big lines youre seeing are called dividers, to create them use three or more `-` or `*` or `_` on a line by themselves
+
+Any of these three cases will create a horizontal rule/divider between sections.
+
+```
+---
+***
+___
+```
+
+## ・ Bullet Points  
+
+To make bullets you can use `-`, `*`, or `+` followed by a space:
+
+```
+- Item A
+- Item B
+  - Subitem
+```
+```
+* Item A
+* Item B
+  * Subitem
+```
+```
++ Item A
++ Item B
+  + Subitem
+```
+
 --- 
 ##  Code Snippets  
 --- 
