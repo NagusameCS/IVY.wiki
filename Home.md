@@ -10,8 +10,6 @@
 Welcome to **IVYSTUDY**, a dynamic, interactive, and fully free study platform built to provide open access to high-quality IB-aligned lessons and resources.  
 This documentation outlines how the system works and how data is structured and accessed.
 
-> _"Security protects your users. Transparency helps them trust and understand you. Never sacrifice the former for the latter—but maximize the latter within the bounds of the former."_
-
 ---
 
 ## 🔗  Quick Links
