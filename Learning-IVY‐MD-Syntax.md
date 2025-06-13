@@ -8,86 +8,10 @@ We additionally make use of `Chart.js`, `Mermaid.js` and `Desmos` for more compl
 
 --- 
 
-##  Headings  
-Use `#` symbols before your text. The number of # symbols indicates the level of the heading.
+## 🗂️ Standard/Basic Syntax
 
+[Generally we recomend you check out this guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to learn the standard MD syntax, everything not covered on there we will explain below
 
-| Heading Level | Markdown Syntax |
-|---------------|-----------------|
-| H1            | `# H1`          |
-| H2            | `## H2`         |
-| H3            | `### H3`        |
-| H4            | `#### H4`       |
-
----
-
-
-##  Special Formatting  
-
-Special formatting lets you add emphasis to your text, if you want to stress certain concepts or ideas this is the way to go
-
-To use **Bold**: Use `**` or `__` around text
-
-```md
-**Bold**
-__Bold__
-```
-
-To use _Italics_: Use `*` or `_` around text
-
-```
-*Italic*
-_Italic_
-```
-
-To use ***BOTH Bold & Italics Simultaneously***: Use *** around text
-```
-***BOTH Bold & Italics***
-```
-
---- 
-## ━━━ Dividers ━━━ 
---- 
-
-Those big lines youre seeing are called dividers, to create them use three or more `-` or `*` or `_` on a line by themselves
-
-Any of these three cases will create a horizontal rule/divider between sections.
-
-```
----
-***
-___
-```
-
-## ・ Bullet Points  
-
-To make bullets you can use `-`, `*`, or `+` followed by a space:
-
-```
-- Item A
-- Item B
-  - Subitem
-```
-```
-* Item A
-* Item B
-  * Subitem
-```
-```
-+ Item A
-+ Item B
-  + Subitem
-```
-
---- 
-##  Code Snippets  
---- 
-##  Links  
---- 
-##  Images  
---- 
-##  Tables  
---- 
 ## 📑 Markschemes
 --- 
 ## 📈 Charts with Chart.js
