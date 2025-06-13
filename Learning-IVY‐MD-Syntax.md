@@ -10,9 +10,21 @@ We additionally make use of `Chart.js`, `Mermaid.js` and `Desmos` for more compl
 
 ## 🗂️ Standard/Basic Syntax
 
-[Generally we recomend you check out this guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to learn the standard MD syntax, everything not covered on there we will explain below
+[Generally we recomend you check out this guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to learn the standard MD syntax, everything not covered on there we will explain below.
+
+As an additional note most LLM's are capable of teaching and understanding standard MD so use that to your advantage, AI is a great educational tool for learning new languages
+
+--- 
+
+## $\sum$ MATH
+To write math inline, wrap your LaTeX code in single dollar signs:
+```
+Let $x \in \mathbb{R}$ such that $x^2 \geq 0$.
+```
+
 
 ## 📑 Markschemes
+
 --- 
 ## 📈 Charts with Chart.js
 --- 
