@@ -1,6 +1,11 @@
 ![SocialBanner](https://github.com/user-attachments/assets/ca667a8a-068a-4045-b40b-5143cf29b10f)
 
-# IVYSTUDY Wiki
+# IVYSTUDY Wiki 
+[![Page](https://img.shields.io/badge/Main_Page-www.ivystudy.org-23352D)](https://www.ivystudy.org)
+[![Main Repo](https://img.shields.io/badge/Main_Repo-GitHub-blue?logo=github)](https://github.com/NagusameCS/IVY)
+[![Backups](https://img.shields.io/badge/Backups-Repo-lightgrey?logo=github)](https://github.com/NagusameCS/Backups)
+[![Exemplars](https://img.shields.io/badge/Exemplars-Repo-lightgrey?logo=github)](https://github.com/NagusameCS/Exemplars)
+
 
 Welcome to **IVYSTUDY**, a dynamic, interactive, and fully free study platform built to provide open access to high-quality IB-aligned lessons and resources.  
 This documentation outlines how the system works and how data is structured and accessed.
