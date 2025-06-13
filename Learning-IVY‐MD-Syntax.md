@@ -1,27 +1,33 @@
-# Intro
+# 📘 Intro
 
-# MD
+# 📝 Markdown (MD)
 
-## Toolbox
+## 🧰 Toolbox
 
-## Standard MD Syntax
-### Headings
-### Special Formatting - Bold - Italic
-### Dividers
-### Bullet points
-### Code Snippets
-### Links
-### Images
-### Tables
+## 🗂️ Standard Markdown Syntax
 
-## Markschemes
+### 🔠 Headings  
+### ✍️ Special Formatting  
+- **Bold**  
+- *Italic*  
 
-## Charts via Charts.js
-### Intro to Charts.js
-### Standard Templates
+### ➖ Dividers  
+### 🔘 Bullet Points  
+### 💻 Code Snippets  
+### 🔗 Links  
+### 🖼️ Images  
+### 📊 Tables  
 
-## Diagrams via Mermaid.js
-### Intro to Mermaid.js
-### Standard Templates
+## 📑 Markschemes
 
-## DESMOS
+## 📈 Charts with Chart.js
+
+### ℹ️ Introduction to Chart.js  
+### 🧪 Standard Templates  
+
+## 🧬 Diagrams with Mermaid.js
+
+### ℹ️ Introduction to Mermaid.js  
+### 🧪 Standard Templates  
+
+## 🧮 DESMOS
