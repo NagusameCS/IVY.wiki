@@ -78,7 +78,7 @@ We believe that study platforms should be secure by default and private by princ
 ## 📜 License and Disclaimer
 
 License:
-Unless otherwise stated, all materials on IVYSTUDY are published under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) and the MIT Liscence (As is explained on the main repo page). You are free to share and adapt the materials as long as you give appropriate credit.
+Unless otherwise stated, all materials on IVYSTUDY are published under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) and the [MIT Liscense](https://github.com/NagusameCS/IVY/blob/main/LICENSE) (As is explained on the main repo page). You are free to share and adapt the materials as long as you give appropriate credit.
 
 Disclaimer:
 
