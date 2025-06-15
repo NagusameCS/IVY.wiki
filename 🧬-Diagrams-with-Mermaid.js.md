@@ -1,5 +1,4 @@
 
-# 🧬 Diagrams with Mermaid.js
 
 
 ## Basic Syntax
