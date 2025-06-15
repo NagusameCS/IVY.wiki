@@ -1,4 +1,4 @@
-# 🧮  Graphing with Desmos
+
 <details>
 <summary>⚠️ Desmos API Disclaimer ⚠️</summary>
 
