@@ -12,16 +12,6 @@ This documentation outlines how the system works and how data is structured and 
 
 ---
 
-## 🔗  Quick Links
-
-| #  | Hyperlink                                                      | Description                                         |
-|----|----------------------------------------------------------------|-----------------------------------------------------|
-| 1  | [Search](https://www.ivystudy.org)                             | Main study resource and lesson search interface     |
-| 2  | [Statistics](https://www.ivystudy.org/info)                    | Analytics and usage statistics for the platform     |
-| 3  | [Page Backups & HTML](https://github.com/NagusameCS/Backups/) | Repository containing backups of rendered content   |
-
----
-
 ## 📦  How IVYSTUDY Loads Content
 
 IVYSTUDY uses GitHub as a data backend. All lesson content and structure metadata is stored as raw files in a GitHub repository.
