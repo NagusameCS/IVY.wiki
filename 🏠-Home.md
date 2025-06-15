@@ -75,3 +75,46 @@ Disclaimer:
 IVYSTUDY is an independent, student-created educational resource. It is not affiliated with the International Baccalaureate (IB) or any official IB organization.
 
 While we strive for accuracy, IVYSTUDY does not guarantee that all content fully aligns with current IB standards. Always cross-reference with official IB materials or your teachers when preparing for assessments.
+
+<details>
+<summary>⚠️ Desmos API Disclaimer ⚠️</summary>
+
+***
+
+NOTICE: Unauthorized use of the Desmos API in a production enviornment is strictly prohibited.
+
+🔒 Use is Restricted
+
+Desmos does not provide open API keys or general-purpose API endpoints for public, commercial, or educational use outside of approved partners. Any attempt to:
+	•	Programmatically generate or manipulate graphs using the Desmos API without approval;
+	•	Circumvent authentication, rate-limits, or access controls;
+	•	Embed or redistribute Desmos features in a way not explicitly allowed under their Terms of Service;
+
+violates Desmos’s policies and may result in service disruption, legal action, or blacklisting.
+
+✅ How to Use Desmos Properly
+
+If you or your organization wish to integrate Desmos technology into your application, curriculum, or product, you must:
+	1.	Apply for access through the official [Desmos Partners page](https://www.desmos.com/partners).
+	2.	Receive an API key and written permission for your intended use.
+	3.	Comply fully with their terms, usage limitations, branding guidelines, and privacy policies.
+
+🔗 Not Affiliated
+
+This project is not affiliated with, endorsed by, or officially supported by Desmos, Inc. All trademarks, logos, and intellectual property belong to their respective owners. Use of the term “Desmos” here refers only to their publicly available tools and documentation, and not to any proprietary or partner-level service.
+
+❗ Consequences of Misuse
+
+Unauthorized or non-partner use of the Desmos API can result in:
+	•	Revoked access to any publicly available Desmos services,
+	•	Cease and desist notices or legal action,
+	•	Data loss or malfunction due to API changes or shutdowns,
+	•	Violation of user trust if personal or student data is mishandled.
+
+⸻
+
+If you’re unsure whether your use case is allowed, assume it is not. Always contact Desmos directly to clarify before integrating any of their services.
+
+Learn more and request access at: https://www.desmos.com/partners
+
+</details>
