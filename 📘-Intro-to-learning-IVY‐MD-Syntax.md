@@ -1,4 +1,3 @@
-# 📘 Intro to learning IVY‐MD Syntax
 
 Markdown is a lightweight markup language that lets you write formatted text using plain text. It’s incredibly easy to learn, but powerful enough to create complex documents, websites, and more. 
 
