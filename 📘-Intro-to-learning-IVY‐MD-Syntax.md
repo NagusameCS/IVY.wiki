@@ -15,7 +15,7 @@ As an additional note most LLM's are capable of teaching and understanding stand
 
 --- 
 
-## $\sum$ MATH
+## 🔢 MATH
 
 ### The first type of Math text is called `Inline Math`
 
