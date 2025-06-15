@@ -72,10 +72,4 @@ CONTENT IN HERE
 
 Its Generally recomended that you just copy paste it rather than memorizing
 
---- 
-
-
----
-
-# 🧮 DESMOS
 
