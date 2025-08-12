@@ -9,11 +9,12 @@ NOTICE: Unauthorized use of the Desmos API in a production enviornment is strict
 🔒 Use is Restricted
 
 Desmos does not provide open API keys or general-purpose API endpoints for public, commercial, or educational use outside of approved partners. Any attempt to:
-	•	Programmatically generate or manipulate graphs using the Desmos API without approval;
-	•	Circumvent authentication, rate-limits, or access controls;
-	•	Embed or redistribute Desmos features in a way not explicitly allowed under their Terms of Service;
 
-violates Desmos’s policies and may result in service disruption, legal action, or blacklisting.
+* Programmatically generate or manipulate graphs using the Desmos API without approval;
+* Circumvent authentication, rate-limits, or access controls;
+* Embed or redistribute Desmos features in a way not explicitly allowed under their Terms of Service;
+
+will be considered a violation of Desmos’s policies and may result in service disruption, legal action, or blacklisting.
 
 ✅ How to Use Desmos Properly
 
