@@ -19,9 +19,9 @@ will be considered a violation of Desmos’s policies and may result in service 
 ✅ How to Use Desmos Properly
 
 If you or your organization wish to integrate Desmos technology into your application, curriculum, or product, you must:
-	1.	Apply for access through the official [Desmos Partners page](https://www.desmos.com/partners).
-	2.	Receive an API key and written permission for your intended use.
-	3.	Comply fully with their terms, usage limitations, branding guidelines, and privacy policies.
+1. Apply for access through the official [Desmos Partners page](https://www.desmos.com/partners).
+2. Receive an API key and written permission for your intended use.
+3. Comply fully with their terms, usage limitations, branding guidelines, and privacy policies.
 
 🔗 Not Affiliated
 
