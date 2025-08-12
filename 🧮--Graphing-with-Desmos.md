@@ -30,10 +30,10 @@ This project is not affiliated with, endorsed by, or officially supported by Des
 ❗ Consequences of Misuse
 
 Unauthorized or non-partner use of the Desmos API can result in:
-	•	Revoked access to any publicly available Desmos services,
-	•	Cease and desist notices or legal action,
-	•	Data loss or malfunction due to API changes or shutdowns,
-	•	Violation of user trust if personal or student data is mishandled.
+* Revoked access to any publicly available Desmos services,
+* Cease and desist notices or legal action,
+* Data loss or malfunction due to API changes or shutdowns,
+* Violation of user trust if personal or student data is mishandled.
 
 ⸻
 
